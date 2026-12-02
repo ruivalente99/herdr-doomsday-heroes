@@ -6,6 +6,11 @@
       "title": "Doomsday Heroes: Toggle Bomb Run",
       "command": "doomsday-tabs.toggle-bomb-run",
       "words": "bomb run game disable enable hide show top bar button"
+    },
+    {
+      "title": "Doomsday Heroes: Toggle Doom Scroll",
+      "command": "doomsday-tabs.toggle-doom-scroll",
+      "words": "doom scroll tiktok reels shorts disable enable hide show top bar button"
     }
   ],
   "cloned_from": {

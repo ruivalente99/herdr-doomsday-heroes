@@ -5,5 +5,10 @@ export const TABS_CONFIG = {
   "toggleCommand": "toggle-bomb-run",
   "panelChildId": "bomb-run",
   "panelLabel": "Bomb Run",
-  "panelIcon": "mods/doomsday-tabs/bomb.svg"
+  "panelIcon": "mods/doomsday-tabs/bomb.svg",
+  "doomToggleKey": "doomsday.doom-scroll",
+  "doomToggleCommand": "toggle-doom-scroll",
+  "doomPanelChildId": "doom-scroll",
+  "doomPanelLabel": "Doom Scroll",
+  "doomPanelIcon": "mods/doom-scroll/icon.svg"
 };

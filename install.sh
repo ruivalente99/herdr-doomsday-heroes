@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
-# Synced from herdr-common. Installs the Doomsday Heroes layout and its seven custom mods into a Herdr app home.
+# Synced from herdr-common. Installs the Doomsday Heroes layout and its eight custom mods into a Herdr app home.
 set -eu
 
 REPO="$(cd "$(dirname "$0")" && pwd)"
 HERDR_HOME="${HERDR_APP_HOME:-$HOME/.config/herdr-app}"
 STAMP="$(date +%Y%m%d-%H%M%S)"
 BACKUP="$HERDR_HOME/backups/doomsday-$STAMP"
-MODS="doomsday-agents doomsday-alerts doomsday-status doomsday-systems doomsday-arena bomb-run doomsday-tabs"
+MODS="doomsday-agents doomsday-alerts doomsday-status doomsday-systems doomsday-arena bomb-run doom-scroll doomsday-tabs"
 
 fail() { echo "install.sh: $*" >&2; exit 1; }
 command -v herdr-app >/dev/null 2>&1 || fail "herdr-app is not on PATH. Install Herdr and try again."
